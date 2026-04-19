@@ -1,0 +1,8 @@
+flask
+flask-cors
+apscheduler
+firebase-admin
+google-genai
+python-dotenv
+google-cloud-firestore
+gunicorn
