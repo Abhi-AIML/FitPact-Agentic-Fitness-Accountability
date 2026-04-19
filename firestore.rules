@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Basic rules for the hackathon
+    // We allow wide read/write access for demo mode, usually we'd secure this with request.auth.uid
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}
